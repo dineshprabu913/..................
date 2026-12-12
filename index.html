@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f6">
+  <meta name="description" content="A cute kawaii pink world filled with games, giggles and happy surprises.">
+  <title>Priya's Pink Paradise 🎀</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one">✿</div>
+  <div class="ambient ambient-two">♡</div>
+  <div class="ambient ambient-three">✧</div>
+
+  <header class="topbar container">
+    <a class="brand" href="#" id="brandHome" aria-label="Priya's Pink Paradise home">
+      <span class="brand-icon">🎀</span>
+      <span>Priya's <b>Pink Paradise</b></span>
+    </a>
+    <nav class="top-nav" aria-label="Main navigation">
+      <button data-nav="home">Home</button>
+      <button data-nav="lucky">Happy Message</button>
+      <button data-nav="gallery">Gallery</button>
+    </nav>
+    <div class="score-pill">⭐ <strong id="scoreValue">0</strong> points</div>
+  </header>
+
+  <main class="container">
+    <section class="welcome-banner">
+      <div class="welcome-copy">
+        <span class="tiny-label">A LITTLE WORLD MADE FOR YOU</span>
+        <h1>Welcome to your<br><span>Pink Paradise, Priya!</span> 💗</h1>
+        <p>A happy little corner filled with games, giggles, surprises and lots of pink magic.</p>
+        <button class="primary-button" id="exploreButton">Explore the fun <span>♡</span></button>
+      </div>
+      <div class="welcome-art" aria-label="Cute bear illustration">
+        <span class="art-sparkle sparkle-a">✦</span>
+        <span class="art-sparkle sparkle-b">♡</span>
+        <span class="art-cloud">☁️</span>
+        <div class="hero-bear">🐻</div>
+        <span class="art-heart">💗</span>
+        <span class="art-flower">🌸</span>
+        <span class="art-caption">stay cute, stay happy!</span>
+      </div>
+    </section>
+
+    <section class="quick-stats" aria-label="Your stats">
+      <article class="stat-card"><span>🎮</span><div><b>13</b><small>Fun games</small></div></article>
+      <article class="stat-card"><span>⭐</span><div><b id="statScore">0</b><small>Your points</small></div></article>
+      <article class="stat-card"><span>💌</span><div><b>∞</b><small>Happy moments</small></div></article>
+    </section>
+
+    <section class="games-section" id="games">
+      <div class="section-heading">
+        <div><span class="tiny-label">PICK YOUR PLAYGROUND</span><h2>Let's have some fun! <span>🎀</span></h2><p>Choose a game and let the happy moments begin.</p></div>
+        <span class="heading-decoration">✿</span>
+      </div>
+
+      <div class="games-grid" id="gamesGrid">
+        <button class="game-card" data-game="tic"><span class="game-icon rose">⭕</span><span class="game-card-copy"><b>Tic Tac Toe</b><small>A tiny battle of X and O</small></span><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="memory"><span class="game-icon lavender">🧠</span><span class="game-card-copy"><b>Memory Match</b><small>Find all matching pairs</small></span><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="bubble"><span class="game-icon sky">🫧</span><span class="game-card-copy"><b>Bubble Pop</b><small>Pop as many as you can</small></span><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="wheel"><span class="game-icon lemon">🎡</span><span class="game-card-copy"><b>Lucky Wheel</b><small>Spin for a happy surprise</small></span><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="reaction"><span class="game-icon peach">⚡</span><span class="game-card-copy"><b>Reaction Test</b><small>Test your reflexes</small></span><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="quiz"><span class="game-icon mint">❓</span><span class="game-card-copy"><b>Emoji Quiz</b><small>Pick the right answer</small></span><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="pet"><span class="game-icon rose">🐻</span><span class="game-card-copy"><b>Virtual Pet</b><small>Look after little Mochi</small></span><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="gift"><span class="game-icon lavender">🎁</span><span class="game-card-copy"><b>Mystery Gift</b><small>Open a little surprise</small></span><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="catch"><span class="game-icon rose">💗</span><span class="game-card-copy"><b>Catch the Hearts</b><small>Catch falling pink hearts</small></span><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="rps"><span class="game-icon sky">✊</span><span class="game-card-copy"><b>Rock Paper Scissors</b><small>Can you beat the bot?</small></span><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="simon"><span class="game-icon lavender">🎨</span><span class="game-card-copy"><b>Color Memory</b><small>Repeat the color pattern</small></span><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="number"><span class="game-icon lemon">🔢</span><span class="game-card-copy"><b>Guess the Number</b><small>Find the secret number</small></span><span class="card-arrow">↗</span></button>
+        <button class="game-card" data-game="compliment"><span class="game-icon peach">💌</span><span class="game-card-copy"><b>Compliment Machine</b><small>Get a lovely note</small></span><span class="card-arrow">↗</span></button>
+      </div>
+
+      <section class="active-game hidden" id="activeGame" aria-live="polite">
+        <button class="back-button" id="backButton">← Back to all games</button>
+        <div id="gameContent"></div>
+      </section>
+    </section>
+
+    <section class="extra-section">
+      <article class="extra-card message-card">
+        <div><span class="tiny-label">A LITTLE REMINDER</span><h2>You make the world brighter! ✨</h2><p>Take a breath, enjoy the little things and remember how special you are.</p><button class="text-button" data-open="lucky">Read a happy message →</button></div>
+        <div class="extra-illustration">💐</div>
+      </article>
+      <article class="extra-card pet-card">
+        <div><span class="tiny-label">SAY HELLO</span><h2>Mochi says hi! 🧸</h2><p>Your tiny virtual friend is waiting for playtime.</p><button class="text-button" data-open="pet">Visit Mochi →</button></div>
+        <div class="extra-illustration">🐻</div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <div class="footer-bow">🎀</div>
+    <b>Made for Priya</b>
+    <p>A little pink universe full of smiles, games and happy surprises.</p>
+    <span>Keep sparkling! ♡</span>
+  </footer>
+
+  <div class="toast-message" id="toast" role="status" aria-live="polite"></div>
+  <button class="floating-home" id="floatingHome" aria-label="Back to home">⌂</button>
+</body>
+</html>
